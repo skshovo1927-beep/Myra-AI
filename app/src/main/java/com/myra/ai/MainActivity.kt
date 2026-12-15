@@ -11,14 +11,14 @@ import kotlinx.coroutines.launch
 
 class MainActivity : AppCompatActivity() {
 
-    private val apiKey = "YOUR_GEMINI_API_KEY"
+    private val apiKey = "AQ.Ab8RN6...IDoUIkbJu8mmUtjYtpVnkU4wNpB6PgJ6Eh-dpHysvHrA"
     private lateinit var model: GenerativeModel
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        model = GenerativeModel(
+        model = GenerativeModel(ho
             modelName = "gemini-1.5-flash",
             apiKey = apiKey
         )
