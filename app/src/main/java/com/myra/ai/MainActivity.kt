@@ -18,7 +18,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        model = GenerativeModel(ho
+        model = GenerativeModel(
             modelName = "gemini-1.5-flash",
             apiKey = apiKey
         )
